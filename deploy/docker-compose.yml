@@ -1,0 +1,16 @@
+services:
+  placement-app:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    container_name: college-placement-platform
+    ports:
+      - "8000:8000"
+    environment:
+      - PLACEMENT_DB_PATH=/app/data/placement.db
+    volumes:
+      - placement_sqlite_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  placement_sqlite_data:

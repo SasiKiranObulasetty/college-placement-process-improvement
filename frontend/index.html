@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Placement Intelligence &amp; Process Improvement</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">CP</div>
+      <div>
+        <h1>Placement Process Improvement</h1>
+        <p class="subtitle">Automated Eligibility &bull; Conserved Funnel Analytics &bull; Bottleneck &amp; SLA Command</p>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <span id="healthBadge" class="pill pill-neutral">Connecting...</span>
+      <button id="btnOpenStudentModal" class="btn btn-secondary" type="button">+ Add Student</button>
+      <button id="btnOpenDriveModal" class="btn btn-primary" type="button">+ New Drive</button>
+    </div>
+  </header>
+
+  <nav class="tab-bar" role="tablist">
+    <button class="tab-btn active" data-tab="funnel" type="button">Funnel KPIs &amp; SLA Alerts</button>
+    <button class="tab-btn" data-tab="tracker" type="button">Student Eligible Drives Tracker</button>
+    <button class="tab-btn" data-tab="analytics" type="button">Bottlenecks &amp; Department Analytics</button>
+  </nav>
+
+  <main class="container">
+    <div id="toastBanner" class="toast hidden" role="status"></div>
+
+    <!-- TAB 1: PLACEMENT FUNNEL KPI DASHBOARD & SLA ALERTS -->
+    <section id="tab-funnel" class="tab-panel active">
+      <div class="filter-row">
+        <div class="filter-group">
+          <label for="funnelDriveSelect">Filter by Drive</label>
+          <select id="funnelDriveSelect">
+            <option value="">All Placement Drives</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="funnelBranchSelect">Filter by Branch</label>
+          <select id="funnelBranchSelect">
+            <option value="">All Departments</option>
+            <option value="CSE">CSE</option>
+            <option value="IT">IT</option>
+            <option value="AIDS">AIDS</option>
+            <option value="ECE">ECE</option>
+            <option value="EEE">EEE</option>
+            <option value="MECH">MECH</option>
+          </select>
+        </div>
+        <div class="filter-group filter-end">
+          <span id="conservationBadge" class="pill pill-ok">Conservation Verified</span>
+          <button id="btnRefreshAll" class="btn btn-secondary" type="button">Refresh Data</button>
+        </div>
+      </div>
+
+      <div class="kpi-grid" id="kpiGrid">
+        <article class="kpi-card">
+          <span class="kpi-label">Eligible Pairs</span>
+          <strong class="kpi-value" id="kpiEligible">0</strong>
+          <span class="kpi-meta">Auto-matched cohort</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">Registered</span>
+          <strong class="kpi-value" id="kpiRegistered">0</strong>
+          <span class="kpi-meta" id="kpiRegRate">0% of eligible</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">Offers Extended</span>
+          <strong class="kpi-value" id="kpiOffered">0</strong>
+          <span class="kpi-meta" id="kpiOfferConv">0% of registered</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">Primary Bottleneck</span>
+          <strong class="kpi-value kpi-warn" id="kpiBottleneck">--</strong>
+          <span class="kpi-meta" id="kpiAvgWait">0.0d avg active wait</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">Active SLA Breaches</span>
+          <strong class="kpi-value kpi-danger" id="kpiBreaches">0</strong>
+          <span class="kpi-meta" id="kpiAlertsCount">0 total alerts</span>
+        </article>
+      </div>
+
+      <div class="two-col-grid">
+        <section class="card">
+          <div class="card-header">
+            <div>
+              <h2>Placement Conversion Funnel</h2>
+              <p class="muted">Eligible &rarr; Registered &rarr; OA &rarr; Technical &rarr; HR &rarr; Offered</p>
+            </div>
+          </div>
+          <div id="funnelBars" class="funnel-list"></div>
+        </section>
+
+        <section class="card">
+          <div class="card-header">
+            <div>
+              <h2>SLA &amp; Deadline Alert Feed</h2>
+              <p class="muted">Prioritized urgent deadlines &amp; stage bottlenecks</p>
+            </div>
+            <select id="alertSeveritySelect" aria-label="Filter alerts by severity">
+              <option value="">All Severities</option>
+              <option value="CRITICAL">CRITICAL</option>
+              <option value="HIGH">HIGH</option>
+              <option value="MEDIUM">MEDIUM</option>
+            </select>
+          </div>
+          <div id="alertFeed" class="alert-feed"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- TAB 2: STUDENT ELIGIBLE DRIVES TRACKER & STAGE PIPELINE -->
+    <section id="tab-tracker" class="tab-panel">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2>Student Eligible Drives Tracker</h2>
+            <p class="muted">Select a student to inspect drive eligibility, exact failed criteria, and register</p>
+          </div>
+          <div class="inline-controls">
+            <select id="trackerStudentSelect" aria-label="Select Student"></select>
+            <select id="trackerEligibilityFilter" aria-label="Filter Eligibility">
+              <option value="ALL">All Drives</option>
+              <option value="ELIGIBLE">Eligible Only</option>
+              <option value="INELIGIBLE">Ineligible Only</option>
+            </select>
+          </div>
+        </div>
+        <div id="studentProfileStrip" class="profile-strip"></div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Company &amp; Role</th>
+                <th>Tier / CTC</th>
+                <th>Cutoffs (CGPA / Backlogs / Branches)</th>
+                <th>Deadline</th>
+                <th>Eligibility &amp; Reasons</th>
+                <th>Status / Action</th>
+              </tr>
+            </thead>
+            <tbody id="eligibleDrivesBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2>Application Pipeline &amp; Stage Progression</h2>
+            <p class="muted">Advance candidates monotonically through OA &rarr; Technical &rarr; HR &rarr; Offered</p>
+          </div>
+          <div class="inline-controls">
+            <select id="appFilterDrive" aria-label="Filter Applications by Drive">
+              <option value="">All Drives</option>
+            </select>
+            <select id="appFilterStage" aria-label="Filter Applications by Stage">
+              <option value="">All Stages</option>
+              <option value="REGISTERED">REGISTERED</option>
+              <option value="OA">OA</option>
+              <option value="TECHNICAL">TECHNICAL</option>
+              <option value="HR">HR</option>
+              <option value="OFFERED">OFFERED</option>
+              <option value="REJECTED">REJECTED</option>
+              <option value="WITHDRAWN">WITHDRAWN</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>App ID</th>
+                <th>Student</th>
+                <th>Drive</th>
+                <th>Current Stage</th>
+                <th>Highest Reached</th>
+                <th>Days in Stage</th>
+                <th>Transition Actions</th>
+              </tr>
+            </thead>
+            <tbody id="applicationsBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: BOTTLENECK LATENCY & DEPARTMENT CONVERSION ANALYTICS -->
+    <section id="tab-analytics" class="tab-panel">
+      <div class="two-col-grid">
+        <section class="card">
+          <div class="card-header">
+            <div>
+              <h2>Stage Bottleneck Latency Analyzer</h2>
+              <p class="muted">Days stuck per stage across active &amp; completed transitions</p>
+            </div>
+          </div>
+          <div id="stageLatencyBars" class="latency-bars"></div>
+          <div class="table-wrap">
+            <table class="data-table compact">
+              <thead>
+                <tr>
+                  <th>Stage</th>
+                  <th>Active</th>
+                  <th>Completed</th>
+                  <th>Avg (d)</th>
+                  <th>Median</th>
+                  <th>P90</th>
+                  <th>Max</th>
+                  <th>Breaches</th>
+                </tr>
+              </thead>
+              <tbody id="stageBottleneckBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-header">
+            <div>
+              <h2>Drive Bottleneck Summary</h2>
+              <p class="muted">Active candidate backlog &amp; SLA breaches per company</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table compact">
+              <thead>
+                <tr>
+                  <th>Drive / Company</th>
+                  <th>SLA (d)</th>
+                  <th>Active</th>
+                  <th>Breaches</th>
+                  <th>Avg Wait</th>
+                  <th>Max Wait</th>
+                  <th>Worst Stage</th>
+                </tr>
+              </thead>
+              <tbody id="driveBottleneckBody"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <section class="card">
+        <div class="card-header">
+          <div>
+            <h2>Department Conversion &amp; Placement Analytics</h2>
+            <p class="muted">Branch-wise funnel throughput, registration rate, offer conversion, and average CTC</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Branch</th>
+                <th>Students</th>
+                <th>Placed</th>
+                <th>Eligible Opps</th>
+                <th>Registered</th>
+                <th>OA</th>
+                <th>Tech</th>
+                <th>HR</th>
+                <th>Offered</th>
+                <th>Reg Rate</th>
+                <th>Offer Conv</th>
+                <th>Placement %</th>
+                <th>Avg CTC</th>
+              </tr>
+            </thead>
+            <tbody id="departmentBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- MODAL: ADD STUDENT -->
+  <div id="studentModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Register Student Profile</h3>
+        <button class="modal-close" data-close="studentModal" type="button">&times;</button>
+      </div>
+      <form id="studentForm" class="form-grid">
+        <label>Student ID <input name="student_id" required placeholder="STU-2026-021" /></label>
+        <label>Full Name <input name="full_name" required placeholder="Vikramaditya Rao" /></label>
+        <label>Branch
+          <select name="branch">
+            <option value="CSE">CSE</option>
+            <option value="IT">IT</option>
+            <option value="AIDS">AIDS</option>
+            <option value="ECE">ECE</option>
+            <option value="EEE">EEE</option>
+            <option value="MECH">MECH</option>
+          </select>
+        </label>
+        <label>Graduation Year <input name="graduation_year" type="number" value="2026" min="2020" max="2035" required /></label>
+        <label>CGPA (0-10) <input name="cgpa" type="number" step="0.01" min="0" max="10" value="8.2" required /></label>
+        <label>Active Backlogs <input name="active_backlogs" type="number" min="0" max="20" value="0" required /></label>
+        <label>10th % <input name="tenth_pct" type="number" step="0.1" min="0" max="100" value="86.0" required /></label>
+        <label>12th % <input name="twelfth_pct" type="number" step="0.1" min="0" max="100" value="84.0" required /></label>
+        <label class="span-2">Skills (comma-separated) <input name="skills" placeholder="Python,SQL,FastAPI" /></label>
+        <div class="modal-actions span-2">
+          <button type="button" class="btn btn-secondary" data-close="studentModal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Create Student</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: ADD DRIVE -->
+  <div id="driveModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Create Placement Drive</h3>
+        <button class="modal-close" data-close="driveModal" type="button">&times;</button>
+      </div>
+      <form id="driveForm" class="form-grid">
+        <label>Drive ID <input name="drive_id" required placeholder="DRV-2026-007" /></label>
+        <label>Company Name <input name="company_name" required placeholder="Vertex Data Labs" /></label>
+        <label>Role Title <input name="role_title" required placeholder="Junior Data Engineer" /></label>
+        <label>Tier
+          <select name="tier">
+            <option value="Super Dream">Super Dream</option>
+            <option value="Dream" selected>Dream</option>
+            <option value="Core">Core</option>
+            <option value="Mass">Mass</option>
+          </select>
+        </label>
+        <label>CTC (LPA) <input name="ctc_lpa" type="number" step="0.1" min="1" value="11.5" required /></label>
+        <label>Min CGPA <input name="min_cgpa" type="number" step="0.1" min="0" max="10" value="7.5" required /></label>
+        <label>Max Backlogs <input name="max_backlogs" type="number" min="0" max="10" value="0" required /></label>
+        <label>Stage SLA (days) <input name="stage_sla_days" type="number" min="1" max="30" value="5" required /></label>
+        <label>Min 10th % <input name="min_tenth_pct" type="number" step="0.1" min="0" max="100" value="75.0" required /></label>
+        <label>Min 12th % <input name="min_twelfth_pct" type="number" step="0.1" min="0" max="100" value="75.0" required /></label>
+        <label>Allowed Branches (comma-separated) <input name="allowed_branches" value="CSE,IT,AIDS" required /></label>
+        <label>Deadline (hours from now) <input name="deadline_hours" type="number" min="1" max="720" value="36" required /></label>
+        <label class="checkbox-row span-2">
+          <input name="allow_already_placed" type="checkbox" /> Allow already placed students
+        </label>
+        <div class="modal-actions span-2">
+          <button type="button" class="btn btn-secondary" data-close="driveModal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Create Drive</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

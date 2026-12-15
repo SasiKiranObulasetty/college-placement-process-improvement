@@ -1,0 +1,326 @@
+{
+  "students": [
+    {"student_id": "STU-2026-001", "full_name": "Aarav Kulkarni", "branch": "CSE", "graduation_year": 2026, "cgpa": 9.15, "active_backlogs": 0, "tenth_pct": 94.2, "twelfth_pct": 92.8, "skills": "Python,FastAPI,SQL,React", "placement_status": "UNPLACED"},
+    {"student_id": "STU-2026-002", "full_name": "Diya Nair", "branch": "CSE", "graduation_year": 2026, "cgpa": 8.75, "active_backlogs": 0, "tenth_pct": 91.0, "twelfth_pct": 89.5, "skills": "Java,Spring Boot,Docker,SQL", "placement_status": "UNPLACED"},
+    {"student_id": "STU-2026-003", "full_name": "Rohan Deshmukh", "branch": "IT", "graduation_year": 2026, "cgpa": 8.40, "active_backlogs": 0, "tenth_pct": 88.4, "twelfth_pct": 86.0, "skills": "Python,pandas,Tableau,SQL", "placement_status": "UNPLACED"},
+    {"student_id": "STU-2026-004", "full_name": "Meera Iyer", "branch": "AIDS", "graduation_year": 2026, "cgpa": 8.95, "active_backlogs": 0, "tenth_pct": 93.5, "twelfth_pct": 91.2, "skills": "Python,PyTorch,SQL,scikit-learn", "placement_status": "UNPLACED"},
+    {"student_id": "STU-2026-005", "full_name": "Kabir Verma", "branch": "ECE", "graduation_year": 2026, "cgpa": 8.10, "active_backlogs": 0, "tenth_pct": 87.0, "twelfth_pct": 85.4, "skills": "C++,Embedded C,Verilog,Python", "placement_status": "UNPLACED"},
+    {"student_id": "STU-2026-006", "full_name": "Ananya Chatterjee", "branch": "CSE", "graduation_year": 2026, "cgpa": 7.85, "active_backlogs": 0, "tenth_pct": 86.2, "twelfth_pct": 84.1, "skills": "TypeScript,Node.js,PostgreSQL", "placement_status": "UNPLACED"},
+    {"student_id": "STU-2026-007", "full_name": "Siddharth Rao", "branch": "IT", "graduation_year": 2026, "cgpa": 7.60, "active_backlogs": 0, "tenth_pct": 82.0, "twelfth_pct": 80.5, "skills": "Python,Django,SQL,Git", "placement_status": "UNPLACED"},
+    {"student_id": "STU-2026-008", "full_name": "Priya Menon", "branch": "ECE", "graduation_year": 2026, "cgpa": 7.90, "active_backlogs": 0, "tenth_pct": 89.0, "twelfth_pct": 87.6, "skills": "MATLAB,VHDL,Python,SQL", "placement_status": "UNPLACED"},
+    {"student_id": "STU-2026-009", "full_name": "Vikram Joshi", "branch": "EEE", "graduation_year": 2026, "cgpa": 7.45, "active_backlogs": 0, "tenth_pct": 81.5, "twelfth_pct": 79.0, "skills": "PLC,Python,Power Systems,SQL", "placement_status": "UNPLACED"},
+    {"student_id": "STU-2026-010", "full_name": "Neha Kapoor", "branch": "CSE", "graduation_year": 2026, "cgpa": 9.30, "active_backlogs": 0, "tenth_pct": 95.8, "twelfth_pct": 94.6, "skills": "Go,Kubernetes,Python,System Design", "placement_status": "UNPLACED"},
+    {"student_id": "STU-2026-011", "full_name": "Aditya Banerjee", "branch": "MECH", "graduation_year": 2026, "cgpa": 7.70, "active_backlogs": 0, "tenth_pct": 84.0, "twelfth_pct": 82.0, "skills": "SolidWorks,ANSYS,Python,SQL", "placement_status": "UNPLACED"},
+    {"student_id": "STU-2026-012", "full_name": "Tanvi Malhotra", "branch": "AIDS", "graduation_year": 2026, "cgpa": 8.25, "active_backlogs": 0, "tenth_pct": 90.1, "twelfth_pct": 88.3, "skills": "Python,SQL,PowerBI,Statistics", "placement_status": "UNPLACED"},
+    {"student_id": "STU-2026-013", "full_name": "Arjun Reddy", "branch": "CSE", "graduation_year": 2026, "cgpa": 6.85, "active_backlogs": 1, "tenth_pct": 78.0, "twelfth_pct": 75.5, "skills": "Java,HTML,CSS,SQL", "placement_status": "UNPLACED"},
+    {"student_id": "STU-2026-014", "full_name": "Ishita Bose", "branch": "IT", "graduation_year": 2026, "cgpa": 7.20, "active_backlogs": 0, "tenth_pct": 79.4, "twelfth_pct": 77.8, "skills": "JavaScript,React,SQL", "placement_status": "UNPLACED"},
+    {"student_id": "STU-2026-015", "full_name": "Karan Mehta", "branch": "ECE", "graduation_year": 2026, "cgpa": 6.60, "active_backlogs": 2, "tenth_pct": 74.2, "twelfth_pct": 71.0, "skills": "C,Arduino,Python", "placement_status": "UNPLACED"},
+    {"student_id": "STU-2026-016", "full_name": "Sneha Patil", "branch": "EEE", "graduation_year": 2026, "cgpa": 8.05, "active_backlogs": 0, "tenth_pct": 88.0, "twelfth_pct": 86.2, "skills": "Python,Control Systems,SQL", "placement_status": "UNPLACED"},
+    {"student_id": "STU-2026-017", "full_name": "Devansh Gupta", "branch": "MECH", "graduation_year": 2026, "cgpa": 6.95, "active_backlogs": 1, "tenth_pct": 76.5, "twelfth_pct": 74.0, "skills": "AutoCAD,CATIA,Excel", "placement_status": "UNPLACED"},
+    {"student_id": "STU-2026-018", "full_name": "Riya Sen", "branch": "CSE", "graduation_year": 2026, "cgpa": 8.55, "active_backlogs": 0, "tenth_pct": 91.8, "twelfth_pct": 90.4, "skills": "Python,FastAPI,AWS,Docker", "placement_status": "UNPLACED"},
+    {"student_id": "STU-2026-019", "full_name": "Harshvardhan Singh", "branch": "IT", "graduation_year": 2026, "cgpa": 8.15, "active_backlogs": 0, "tenth_pct": 86.5, "twelfth_pct": 84.9, "skills": "C++,SQL,Linux,Networking", "placement_status": "UNPLACED"},
+    {"student_id": "STU-2026-020", "full_name": "Pooja Krishnan", "branch": "AIDS", "graduation_year": 2026, "cgpa": 7.50, "active_backlogs": 0, "tenth_pct": 83.0, "twelfth_pct": 81.2, "skills": "Python,NumPy,SQL,Pandas", "placement_status": "OPTED_OUT"}
+  ],
+  "drives": [
+    {
+      "drive_id": "DRV-2026-001",
+      "company_name": "Apex Cloud Systems",
+      "role_title": "Software Development Engineer I",
+      "tier": "Super Dream",
+      "ctc_lpa": 18.5,
+      "min_cgpa": 8.0,
+      "max_backlogs": 0,
+      "allowed_branches": ["CSE", "IT", "AIDS"],
+      "min_tenth_pct": 80.0,
+      "min_twelfth_pct": 80.0,
+      "allow_already_placed": false,
+      "deadline_offset_hours": 18,
+      "drive_status": "OPEN",
+      "stage_sla_days": 4
+    },
+    {
+      "drive_id": "DRV-2026-002",
+      "company_name": "Meridian FinTech",
+      "role_title": "Associate Data Analyst",
+      "tier": "Dream",
+      "ctc_lpa": 12.0,
+      "min_cgpa": 7.5,
+      "max_backlogs": 0,
+      "allowed_branches": ["CSE", "IT", "ECE", "AIDS"],
+      "min_tenth_pct": 75.0,
+      "min_twelfth_pct": 75.0,
+      "allow_already_placed": false,
+      "deadline_offset_hours": 36,
+      "drive_status": "OPEN",
+      "stage_sla_days": 5
+    },
+    {
+      "drive_id": "DRV-2026-003",
+      "company_name": "Vanguard Semiconductors",
+      "role_title": "Embedded & VLSI Engineer",
+      "tier": "Dream",
+      "ctc_lpa": 13.5,
+      "min_cgpa": 7.2,
+      "max_backlogs": 0,
+      "allowed_branches": ["ECE", "EEE"],
+      "min_tenth_pct": 75.0,
+      "min_twelfth_pct": 75.0,
+      "allow_already_placed": false,
+      "deadline_offset_hours": 96,
+      "drive_status": "OPEN",
+      "stage_sla_days": 5
+    },
+    {
+      "drive_id": "DRV-2026-004",
+      "company_name": "Kinetix Robotics",
+      "role_title": "Mechatronics Systems Engineer",
+      "tier": "Core",
+      "ctc_lpa": 9.0,
+      "min_cgpa": 6.8,
+      "max_backlogs": 1,
+      "allowed_branches": ["MECH", "ECE", "EEE"],
+      "min_tenth_pct": 70.0,
+      "min_twelfth_pct": 70.0,
+      "allow_already_placed": false,
+      "deadline_offset_hours": 72,
+      "drive_status": "OPEN",
+      "stage_sla_days": 6
+    },
+    {
+      "drive_id": "DRV-2026-005",
+      "company_name": "NovaHealth Analytics",
+      "role_title": "Product & Business Analyst",
+      "tier": "Dream",
+      "ctc_lpa": 11.2,
+      "min_cgpa": 7.0,
+      "max_backlogs": 0,
+      "allowed_branches": ["CSE", "IT", "ECE", "EEE", "MECH", "AIDS"],
+      "min_tenth_pct": 70.0,
+      "min_twelfth_pct": 70.0,
+      "allow_already_placed": true,
+      "deadline_offset_hours": -24,
+      "drive_status": "IN_PROGRESS",
+      "stage_sla_days": 4
+    },
+    {
+      "drive_id": "DRV-2026-006",
+      "company_name": "StrataGrid Data",
+      "role_title": "Graduate Software Trainee",
+      "tier": "Mass",
+      "ctc_lpa": 6.5,
+      "min_cgpa": 6.5,
+      "max_backlogs": 1,
+      "allowed_branches": ["CSE", "IT", "ECE", "EEE", "MECH", "AIDS"],
+      "min_tenth_pct": 65.0,
+      "min_twelfth_pct": 65.0,
+      "allow_already_placed": false,
+      "deadline_offset_hours": 144,
+      "drive_status": "OPEN",
+      "stage_sla_days": 7
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "APP-2026-001",
+      "student_id": "STU-2026-010",
+      "drive_id": "DRV-2026-001",
+      "stage_history": [
+        {"stage": "REGISTERED", "days_ago_entered": 15.0},
+        {"stage": "OA", "days_ago_entered": 12.0},
+        {"stage": "TECHNICAL", "days_ago_entered": 7.5},
+        {"stage": "HR", "days_ago_entered": 3.0},
+        {"stage": "OFFERED", "days_ago_entered": 1.0}
+      ]
+    },
+    {
+      "application_id": "APP-2026-002",
+      "student_id": "STU-2026-001",
+      "drive_id": "DRV-2026-001",
+      "stage_history": [
+        {"stage": "REGISTERED", "days_ago_entered": 14.0},
+        {"stage": "OA", "days_ago_entered": 11.0},
+        {"stage": "TECHNICAL", "days_ago_entered": 6.0},
+        {"stage": "HR", "days_ago_entered": 3.2}
+      ]
+    },
+    {
+      "application_id": "APP-2026-003",
+      "student_id": "STU-2026-002",
+      "drive_id": "DRV-2026-001",
+      "stage_history": [
+        {"stage": "REGISTERED", "days_ago_entered": 13.0},
+        {"stage": "OA", "days_ago_entered": 10.0},
+        {"stage": "TECHNICAL", "days_ago_entered": 6.5}
+      ]
+    },
+    {
+      "application_id": "APP-2026-004",
+      "student_id": "STU-2026-004",
+      "drive_id": "DRV-2026-001",
+      "stage_history": [
+        {"stage": "REGISTERED", "days_ago_entered": 12.0},
+        {"stage": "OA", "days_ago_entered": 8.0}
+      ]
+    },
+    {
+      "application_id": "APP-2026-005",
+      "student_id": "STU-2026-003",
+      "drive_id": "DRV-2026-001",
+      "stage_history": [
+        {"stage": "REGISTERED", "days_ago_entered": 12.0},
+        {"stage": "OA", "days_ago_entered": 9.5},
+        {"stage": "REJECTED", "days_ago_entered": 6.0}
+      ]
+    },
+    {
+      "application_id": "APP-2026-006",
+      "student_id": "STU-2026-018",
+      "drive_id": "DRV-2026-002",
+      "stage_history": [
+        {"stage": "REGISTERED", "days_ago_entered": 16.0},
+        {"stage": "OA", "days_ago_entered": 13.0},
+        {"stage": "TECHNICAL", "days_ago_entered": 8.0},
+        {"stage": "HR", "days_ago_entered": 4.0},
+        {"stage": "OFFERED", "days_ago_entered": 1.5}
+      ]
+    },
+    {
+      "application_id": "APP-2026-007",
+      "student_id": "STU-2026-006",
+      "drive_id": "DRV-2026-002",
+      "stage_history": [
+        {"stage": "REGISTERED", "days_ago_entered": 15.0},
+        {"stage": "OA", "days_ago_entered": 11.0},
+        {"stage": "TECHNICAL", "days_ago_entered": 7.5}
+      ]
+    },
+    {
+      "application_id": "APP-2026-008",
+      "student_id": "STU-2026-007",
+      "drive_id": "DRV-2026-002",
+      "stage_history": [
+        {"stage": "REGISTERED", "days_ago_entered": 14.0},
+        {"stage": "OA", "days_ago_entered": 9.0}
+      ]
+    },
+    {
+      "application_id": "APP-2026-009",
+      "student_id": "STU-2026-012",
+      "drive_id": "DRV-2026-002",
+      "stage_history": [
+        {"stage": "REGISTERED", "days_ago_entered": 12.0},
+        {"stage": "OA", "days_ago_entered": 10.0},
+        {"stage": "TECHNICAL", "days_ago_entered": 6.0},
+        {"stage": "REJECTED", "days_ago_entered": 2.5}
+      ]
+    },
+    {
+      "application_id": "APP-2026-010",
+      "student_id": "STU-2026-005",
+      "drive_id": "DRV-2026-003",
+      "stage_history": [
+        {"stage": "REGISTERED", "days_ago_entered": 14.0},
+        {"stage": "OA", "days_ago_entered": 10.5},
+        {"stage": "TECHNICAL", "days_ago_entered": 6.2},
+        {"stage": "HR", "days_ago_entered": 3.8}
+      ]
+    },
+    {
+      "application_id": "APP-2026-011",
+      "student_id": "STU-2026-008",
+      "drive_id": "DRV-2026-003",
+      "stage_history": [
+        {"stage": "REGISTERED", "days_ago_entered": 11.0},
+        {"stage": "OA", "days_ago_entered": 7.0}
+      ]
+    },
+    {
+      "application_id": "APP-2026-012",
+      "student_id": "STU-2026-016",
+      "drive_id": "DRV-2026-003",
+      "stage_history": [
+        {"stage": "REGISTERED", "days_ago_entered": 14.0},
+        {"stage": "OA", "days_ago_entered": 11.0},
+        {"stage": "TECHNICAL", "days_ago_entered": 5.5},
+        {"stage": "HR", "days_ago_entered": 2.5},
+        {"stage": "OFFERED", "days_ago_entered": 0.5}
+      ]
+    },
+    {
+      "application_id": "APP-2026-013",
+      "student_id": "STU-2026-011",
+      "drive_id": "DRV-2026-004",
+      "stage_history": [
+        {"stage": "REGISTERED", "days_ago_entered": 10.0},
+        {"stage": "OA", "days_ago_entered": 7.0},
+        {"stage": "TECHNICAL", "days_ago_entered": 2.5}
+      ]
+    },
+    {
+      "application_id": "APP-2026-014",
+      "student_id": "STU-2026-017",
+      "drive_id": "DRV-2026-004",
+      "stage_history": [
+        {"stage": "REGISTERED", "days_ago_entered": 9.0},
+        {"stage": "OA", "days_ago_entered": 6.5},
+        {"stage": "REJECTED", "days_ago_entered": 3.0}
+      ]
+    },
+    {
+      "application_id": "APP-2026-015",
+      "student_id": "STU-2026-009",
+      "drive_id": "DRV-2026-004",
+      "stage_history": [
+        {"stage": "REGISTERED", "days_ago_entered": 7.5}
+      ]
+    },
+    {
+      "application_id": "APP-2026-016",
+      "student_id": "STU-2026-003",
+      "drive_id": "DRV-2026-005",
+      "stage_history": [
+        {"stage": "REGISTERED", "days_ago_entered": 14.0},
+        {"stage": "OA", "days_ago_entered": 10.0},
+        {"stage": "TECHNICAL", "days_ago_entered": 5.0},
+        {"stage": "HR", "days_ago_entered": 2.0},
+        {"stage": "OFFERED", "days_ago_entered": 0.5}
+      ]
+    },
+    {
+      "application_id": "APP-2026-017",
+      "student_id": "STU-2026-014",
+      "drive_id": "DRV-2026-005",
+      "stage_history": [
+        {"stage": "REGISTERED", "days_ago_entered": 12.0},
+        {"stage": "OA", "days_ago_entered": 8.5}
+      ]
+    },
+    {
+      "application_id": "APP-2026-018",
+      "student_id": "STU-2026-019",
+      "drive_id": "DRV-2026-005",
+      "stage_history": [
+        {"stage": "REGISTERED", "days_ago_entered": 12.0},
+        {"stage": "OA", "days_ago_entered": 9.0},
+        {"stage": "TECHNICAL", "days_ago_entered": 4.8}
+      ]
+    },
+    {
+      "application_id": "APP-2026-019",
+      "student_id": "STU-2026-013",
+      "drive_id": "DRV-2026-006",
+      "stage_history": [
+        {"stage": "REGISTERED", "days_ago_entered": 5.5}
+      ]
+    },
+    {
+      "application_id": "APP-2026-020",
+      "student_id": "STU-2026-014",
+      "drive_id": "DRV-2026-006",
+      "stage_history": [
+        {"stage": "REGISTERED", "days_ago_entered": 8.0},
+        {"stage": "OA", "days_ago_entered": 4.0}
+      ]
+    }
+  ]
+}
